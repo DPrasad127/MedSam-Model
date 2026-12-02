@@ -17,6 +17,5 @@ Specially related to images on the field of topic: Medical image instance segmen
 
 
 
-
 a<img width="615" height="516" alt="Screenshot 2026-11-30 220916" src="https://github.com/user-attachments/assets/1b4280e8-17d7-46d9-83d9-2b79f32a6257" />
 442-ed369de4b22c" />
